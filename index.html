@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Navigation Drawer </title>
+  <!--Css file-->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="topbar">
+  <button id="menuBtn">☰</button>
+  <h1>Dashboard</h1>
+</header>
+
+<!-- OVERLAY -->
+<div class="overlay" id="overlay"></div>
+
+<!-- DRAWER -->
+<aside class="drawer" id="drawer">
+  <div class="drawer-header">
+    <h2>Navigation</h2>
+    <button id="closeBtn">✕</button>
+  </div>
+
+  <nav class="drawer-menu">
+    <a class="active">🏠 Dashboard</a>
+    <a>🎓 My Courses</a>
+    <a>💬 Messages <span class="badge">3</span></a>
+    <a>📊 Progress</a>
+    <a>⚙️ Settings</a>
+    <a>❓ Help & Support</a>
+  </nav>
+
+  <div class="drawer-user">
+    <div class="avatar">P</div>
+    <div>
+      <strong>Pavithra</strong>
+      <span>Administrator</span>
+    </div>
+  </div>
+</aside>
+
+<!-- MAIN CONTENT (VISIBLE) -->
+<main class="content">
+  <h2>Welcome back, Pavithra 👋</h2>
+  <p class="subtitle">
+    Manage your Full Stack Development learning from one place.
+  </p>
+
+  <section class="cards">
+    <div class="card">
+      <h4>📘 Enrolled Course</h4>
+      <p>Full Stack Development</p>
+      <span>HTML, CSS, JavaScript, React, Node.js</span>
+    </div>
+
+    <div class="card">
+      <h4>⏱ Progress</h4>
+      <p>68% Completed</p>
+      <span>Consistent learning streak</span>
+    </div>
+
+    <div class="card">
+      <h4>📝 Assignments</h4>
+      <p>3 Pending</p>
+      <span>Due this week</span>
+    </div>
+
+    <div class="card">
+      <h4>🏆 Achievements</h4>
+      <p>5 Badges</p>
+      <span>Great progress!</span>
+    </div>
+  </section>
+</main>
+<!--JS file-->
+<script src="script.js"></script>
+</body>
+</html>
